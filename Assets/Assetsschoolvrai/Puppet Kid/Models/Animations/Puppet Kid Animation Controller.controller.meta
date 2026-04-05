@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: badb1b5016e92c94bb5cc236f31edccb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 230773
+  packageName: Puppet | Kid | Free Demo
+  packageVersion: 1.1
+  assetPath: Assets/Puppet Kid/Models/Animations/Puppet Kid Animation Controller.controller
+  uploadId: 607947

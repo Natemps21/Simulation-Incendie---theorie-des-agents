@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 90abd1ec00bf305498a8aa2b3fdd1d80
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 146253
+  packageName: School assets
+  packageVersion: 1.0
+  assetPath: Assets/school/Prefabs/props/book3.prefab
+  uploadId: 436609

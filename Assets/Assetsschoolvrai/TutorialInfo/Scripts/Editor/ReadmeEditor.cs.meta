@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 22f37c5db61e8c04586d00a197bc728e
+timeCreated: 1484146680
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 230773
+  packageName: Puppet | Kid | Free Demo
+  packageVersion: 1.1
+  assetPath: Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs
+  uploadId: 607947

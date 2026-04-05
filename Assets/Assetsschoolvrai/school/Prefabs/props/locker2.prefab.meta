@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a4ec8a05b1b323e4aba2b034b866bdf1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 146253
+  packageName: School assets
+  packageVersion: 1.0
+  assetPath: Assets/school/Prefabs/props/locker2.prefab
+  uploadId: 436609

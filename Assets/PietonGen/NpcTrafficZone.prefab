@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6343611402733937381
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 38680543646808756}
+  - component: {fileID: 5735209986506119621}
+  - component: {fileID: 7991367432477327844}
+  m_Layer: 0
+  m_Name: NpcTrafficZone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &38680543646808756
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6343611402733937381}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.28565517, z: -0, w: 0.9583325}
+  m_LocalPosition: {x: 9.2, y: -8.352222, z: 12.9}
+  m_LocalScale: {x: 3.08, y: 1, z: 5.02}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 33.196, z: 0}
+--- !u!65 &5735209986506119621
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6343611402733937381}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2, y: 1, z: 10}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &7991367432477327844
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6343611402733937381}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f16a5922dee128b4ca451e46db2acc2b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcTrafficSystem
+  spawnArea: {fileID: 5735209986506119621}
+  trafficDirection: 1
+  density: 1.16
+  npcSpeed: 1.25
+  npcPrefabs:
+  - npcPrefab: {fileID: 5856879426317113749, guid: a70c366ca49b45c4889656583ac9053e, type: 3}
+    spawnWeight: 0
+  - npcPrefab: {fileID: 4675573491783898455, guid: ecac199cc5554604182983fb58ca7f0f, type: 3}
+    spawnWeight: 0
+  - npcPrefab: {fileID: 8027057966121039039, guid: 9b4bcabf04b7ca1489a054b78ee6e188, type: 3}
+    spawnWeight: 0
+  - npcPrefab: {fileID: 3281755754987455352, guid: e6aeec36003cf9446a75c4e91e4e061e, type: 3}
+    spawnWeight: 0
+  - npcPrefab: {fileID: 3348641785564449632, guid: 3c6ccbf42545e5d4d9730e121301b9be, type: 3}
+    spawnWeight: 0
+  - npcPrefab: {fileID: 8921330990437803623, guid: c69d1a09527ddf24ba00416016e5c773, type: 3}
+    spawnWeight: 0
+  - npcPrefab: {fileID: 4629455581231081546, guid: 576e5edf78848524b8ad3e7d2b3ebfe0, type: 3}
+    spawnWeight: 0
+  - npcPrefab: {fileID: 6174326141219191701, guid: 16c8340d0d0b43841857b1b233f718dd, type: 3}
+    spawnWeight: 0
+  - npcPrefab: {fileID: 2306769892806513762, guid: ece5b4e3efb472347ad7f25737fcb52a, type: 3}
+    spawnWeight: 0
+  - npcPrefab: {fileID: 4978816779655408403, guid: 51403df00c1b2524d9ddd323e400d1a2, type: 3}
+    spawnWeight: 0
+  - npcPrefab: {fileID: 7296818736855454420, guid: ea56304fa704d0946b92d68d41c44bd5, type: 3}
+    spawnWeight: 0
+  - npcPrefab: {fileID: 5726847344798059793, guid: b8c1e0bc2de15bd48b023ebfb5b08429, type: 3}
+    spawnWeight: 1
+  isSystemActive: 1
